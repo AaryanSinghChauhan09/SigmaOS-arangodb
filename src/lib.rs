@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-arangodb: ArangoDB database model.
 //!
 //! Real implementation: databases, collections, validation.

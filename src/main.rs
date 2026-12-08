@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-arangodb — CLI over the Arangodb entity store.
 //!
 //! Commands per entity (database (Database), collection (Collection)):
