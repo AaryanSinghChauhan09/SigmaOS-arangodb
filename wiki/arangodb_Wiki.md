@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-arangodb Component Wiki
+# SigmaOS-arangodb Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-arangodb provides No GitHub description is set; component scope remains unclassified. for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+No GitHub description is set; component scope remains unclassified
 
-## Principles
-- Single Responsibility
-- SigmaOS-arangodb Abstraction
-- Fail-Fast on SigmaOS-arangodb Initialization Errors
-- Deterministic SigmaOS-arangodb Setup
-- Clear Abstraction Over SigmaOS-arangodb APIs
-- Composition over Inheritance for SigmaOS-arangodb extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-arangodb follows a SigmaOS-arangodb pattern:
-- **SigmaOS-arangodb Core**: Provides SigmaOS-arangodb support, SigmaOS-arangodb management, and SigmaOS-arangodb tracking
-- **Management**: Supports SigmaOS-arangodb management, SigmaOS-arangodb configuration, and SigmaOS-arangodb lifecycle
-- **Tracking**: Supports SigmaOS-arangodb status, SigmaOS-arangodb tracking, and SigmaOS-arangodb lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-arangodb configurations or unsupported SigmaOS-arangodb types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-arangodb by given configuration
--  - Register a SigmaOS-arangodb by given name
--  - Get SigmaOS-arangodb status and SigmaOS-arangodb availability
--  - Track SigmaOS-arangodb management and SigmaOS-arangodb tracking
-- Error types for SigmaOS-arangodb failure scenarios or unsupported SigmaOS-arangodb types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-arangodb configuration
-2. **Act**: Execute the code under test (SigmaOS-arangodb init, SigmaOS-arangodb management)
-3. **Assert**: Verify the expected SigmaOS-arangodb results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-arangodb-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-arangodb initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-arangodb failure scenarios
-- Unit tests provided for SigmaOS-arangodb management and configuration
-- Integration tests for full SigmaOS-arangodb system with actual SigmaOS-arangodb integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-arangodb types
-- Expand SigmaOS-arangodb capabilities (SigmaOS-arangodb features, SigmaOS-arangodb configurations, SigmaOS-arangodb tracking)
-- Add lifecycle features (SigmaOS-arangodb tracking, SigmaOS-arangodb lifecycle, SigmaOS-arangodb propagation)
-- Create integration tests with actual SigmaOS-arangodb systems and SigmaOS-arangodb integration
-- Implement SigmaOS-arangodb persistence and SigmaOS-arangodb state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
