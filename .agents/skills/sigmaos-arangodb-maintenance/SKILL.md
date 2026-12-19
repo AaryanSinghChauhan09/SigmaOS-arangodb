@@ -1,6 +1,6 @@
 ---
 name: sigmaos-arangodb-maintenance
-description: Maintain SigmaOS-arangodb (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-arangodb (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-arangodb Maintenance & Parity Skill
