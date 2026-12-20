@@ -1,6 +1,6 @@
 # SigmaOS-arangodb
 
-No GitHub description is set; component scope remains unclassified.
+ArangoDB database model.
 
 - **Category:** Databases
 - **Engine:** database
