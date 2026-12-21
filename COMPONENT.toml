@@ -7,7 +7,7 @@ description = "ArangoDB database model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-arangodb"]
 depends_on = []
 
 [maturity]
