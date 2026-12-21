@@ -1,6 +1,6 @@
 # SigmaOS-arangodb Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+ArangoDB database model
 
 ## Component contract
 
