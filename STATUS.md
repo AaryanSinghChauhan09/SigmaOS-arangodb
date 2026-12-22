@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** ArangoDB database model.
+- **Description:** ArangoDB database model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-arangodb` · Version `0.1.0` · Kind `database` · Category `Databases`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
