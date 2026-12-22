@@ -4,7 +4,7 @@ ArangoDB database model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-arangodb`
 - **Maturity:** Implemented
 - **Language:** rust
 
